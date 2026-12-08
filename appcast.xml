@@ -4,6 +4,14 @@
     <title>Opdrachten</title>
     <!-- items -->
     <item>
+      <title>Versie 1.0.5</title>
+      <pubDate>Tue, 08 Dec 2026 14:58:32 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/maxtech20/opdrachten-releases/releases/download/v1.0.5/Opdrachten-1.0.5.zip" length="2609294" type="application/octet-stream" sparkle:edSignature="GNs+q2zhsjdflIBRhamNM/+YDcP7mfhXUd7uQM8BGlZ/DH4OgJMUx557ZUnObi2eS0ZGbzx0alN/KNqBpce/Cg=="/>
+    </item>
+    <item>
       <title>Versie 1.0.4</title>
       <pubDate>Mon, 07 Dec 2026 16:23:18 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
